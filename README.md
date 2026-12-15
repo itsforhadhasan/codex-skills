@@ -1,8 +1,8 @@
 # Codex Skills
 
-বাংলায় ব্যবহার ও ইনস্টলেশনের নির্দেশনাসহ Codex স্কিলের সংগ্রহ।
+A collection of Codex skills with links to setup and usage instructions.
 
-## অডিও স্কিল
+## Audio Skills
 
-- [Speech](https://github.com/openai/skills/blob/main/skills/.curated/speech/SKILL.md) — লেখা থেকে ভয়েসওভার বা কথ্য অডিও তৈরি করতে।
-- [Transcribe](https://github.com/openai/skills/blob/main/skills/.curated/transcribe/SKILL.md) — অডিও বা ভিডিওর কথাকে লেখায় রূপান্তর করতে।
+- Use [Speech](https://github.com/openai/skills/blob/main/skills/.curated/speech/SKILL.md) to turn text into spoken audio or voiceovers.
+- Use [Transcribe](https://github.com/openai/skills/blob/main/skills/.curated/transcribe/SKILL.md) to turn speech from audio or video into text.
